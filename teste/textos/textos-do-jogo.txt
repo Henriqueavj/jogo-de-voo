@@ -1,0 +1,188 @@
+# Todos os textos do jogo, e quando cada um aparece
+
+Reunido em 28/12/2026 e conferido de novo depois que os avisos em voo ficaram menores. É para o chat criativo melhorar a escrita.
+
+## Pedido ao chat criativo
+Reescreva os textos abaixo. Quem faz o jogo acha que hoje estão secos.
+
+**O jogo:** uma criatura, a harpia-sol, leva um menino para voar sobre uma baía inspirada no Nordeste. Há dois lugares: a baía, livre, e o modo Obstáculos, um desfiladeiro sem fim. Quem joga inclui crianças e pessoas com dificuldade de movimento.
+
+**Regras**
+- Português do Brasil, claro, para ler em um olhar. Em voo, a pessoa tem menos de 2 segundos.
+- Sem culpa, derrota ou susto quando algo dá errado.
+- Respeite o tamanho máximo, em letras com espaços. Onde não houver número, fique perto do tamanho de hoje.
+- Mantenha o que está entre chaves, como `{pontos}`: o jogo põe o valor ali.
+- O mesmo nome para a mesma coisa em todo lugar. Nomes de hoje: fera, Embalo, carga, brilho, Giro, Freio, Asas, círculo, sequência, perdão.
+- Não crie função nova. Ideia de texto para um momento que ainda não existe vai em uma lista separada, no fim.
+
+**Como responder:** uma tabela com o código (como `V3`) e o texto novo. Se for manter, não precisa listar. Se quiser mudar um nome usado em vários lugares, diga isso primeiro.
+
+**Mais importantes, nesta ordem:** avisos em voo (V), fim da partida (F), dicas (D), menu inicial e pausa (M). As Opções (O) podem ser diretas.
+
+## V. Avisos em voo
+Aparecem no alto, ao centro, por 1,8 s, em letra pequena, leve e um pouco transparente. **São adendos: não podem disputar a atenção com o voo.** Quanto mais curto, melhor. Duas linhas: a de cima (até 20 letras) e a de baixo, menor (até 32). Se um aviso não fizer falta, sugira tirar.
+
+| Código | Quando | Linha de cima | Linha de baixo |
+|---|---|---|---|
+| V1 | Bateu na pedra, com pontos em jogo | Opa! | {pontos} pontos se soltaram |
+| V2 | Bateu na pedra, sem pontos em jogo | Opa! | (vazia) |
+| V3 | Tocou a água com pontos em jogo | Tocou a água | {pontos} pontos se soltaram |
+| V4 | Tocou a areia com pontos em jogo | Tocou a areia | {pontos} pontos se soltaram |
+| V5 | Obstáculos: quebrou a pedra rachada com o Embalo | Quebrou! | (vazia) |
+| V6 | Obstáculos: passou pelo buraco da pedra rachada, sem quebrar. Ganha meia carga | Passou pelo buraco! | Meia carga para a fera |
+| V7 | Pegou um círculo azul, que enche a carga | +{pontos} | Carga para a fera |
+| V8 | Pegou um círculo girando | +{pontos} | com giro |
+| V9 | Pegou um círculo girando, com a asa acesa: vale ainda mais | +{pontos} | com giro e brilho |
+| V10 | Obstáculos: a cada três círculos dourados, a pista acelera | +{pontos} | Mais rápido! |
+| V11 | Baía: pegou um círculo numerado da sequência, de 1 a 9 | {número} de 10 | +{pontos} (e "com giro" ou "com giro e brilho") |
+| V12 | Baía: completou a sequência. Um arco se fecha em volta do texto | Dez de dez! | (vazia) |
+| V13 | Baía: errou um círculo da sequência, que volta mais perto. Fica 2,4 s | O {número} volta mais perto | Restam {n} perdões / Resta 1 perdão / Era o último perdão / (vazia, com perdões sem limite) |
+| V14 | Entrou em um túnel de vento | Vento a favor! | (vazia) |
+| V15 | Baía: chegou à borda do mapa, e o vento a traz de volta. Fica até voltar | O vento leva você de volta | (vazia) |
+| V16 | Obstáculos: trocou o modo de voar no meio, e a partida recomeça | Partida nova | {modo} |
+| V17 | Escolheu outro modo de voar no menu. Aparece ao voltar ao voo | {modo} | (vazia; em Obstáculos, "Partida nova") |
+
+### Pequenos, sempre na tela
+| Código | Quando | Texto |
+|---|---|---|
+| V20 | Pontos que ainda não foram guardados, embaixo do total (até 14 letras) | {pontos} em jogo |
+| V21 | Os pontos acabaram de ser guardados | ✓ {pontos} guardados |
+| V22 | Obstáculos: distância, dentro do arco | {km} km |
+| V23 | Opção "Velocidade e altura" ligada | {n} km/h e {n} m |
+| V24 | Botões do toque (até 7 letras) | Asas, Freio, Giro |
+| V25 | O botão Giro, com a carga cheia (até 7 letras) | Embalo |
+| V26 | A câmera ficou virada para o lado | Recentrar câmera |
+
+## D. Dicas de comando
+Uma por vez, no primeiro voo, na hora em que fazem falta. Até 60 letras. Mudam conforme a pessoa usa toque, teclado ou controle.
+
+| Código | Quando | Texto |
+|---|---|---|
+| D1 | Na largada, no toque | Arraste o dedo para dirigir. Para baixo, sobe |
+| D2 | Na largada, no controle | Direcional ou analógico esquerdo dirige. Para baixo, sobe |
+| D3 | Na largada, no teclado | W A S D ou setas dirigem. Para baixo, sobe |
+| D4 | Final de D1 a D3 se a opção "Para cima sobe" estiver ligada | Para cima, sobe |
+| D5 | A fera perde altura, ou depois de 6 s | Asas para ganhar altura e velocidade (com a tecla ou o botão: "Asas (Espaço)…") |
+| D6 | Há pedra por perto | Passe a asa rente à pedra: dá pontos e carga |
+| D7 | Carga cheia, com o giro automático ligado | Embalo pronto: direcional para cima, e a fera dispara ("para baixo", com D4) |
+| D8 | O círculo 1 está aceso | Atravesse o círculo 1. A sequência vai até o 10 |
+| D9 | Primeira curva bem fechada | Freio e Giro fecham a curva (ou só um: "Giro fecha a curva") |
+| D10 | Depois de 25 s, no toque | Arraste do lado esquerdo para olhar em volta (ou "direito") |
+| D11 | Depois de 25 s, no controle | O analógico direito olha em volta |
+| D12 | Depois de 25 s, no teclado | O mouse olha em volta |
+
+## F. Fim da partida, em Obstáculos
+A tela mostra a distância bem grande e, embaixo:
+
+| Código | Quando | Texto |
+|---|---|---|
+| F1 | Passou do recorde (até 24 letras) | Seu novo recorde! |
+| F2 | Não passou (até 24 letras) | Seu recorde: {km} km |
+| F3 | Sempre, pequeno, embaixo | {modo}: "Eu conduzo" ou "A fera me ajuda" |
+| F5 | Guardou pontos na partida, pequeno | {pontos} pontos |
+| F4 | Depois de 1 s (até 28 letras) | Toque para voar de novo |
+
+## C. Ao abrir
+| Código | Quando | Texto |
+|---|---|---|
+| C1 | Nome do jogo, provisório | Jogo de voo |
+| C2 | Carregando | Carregando |
+| C3 | Falhou ao abrir | O jogo não abriu. Toque ou aperte uma tecla para tentar de novo. |
+
+## M. Tela inicial e pausa
+O nome fica no botão (até 18 letras). A explicação aparece no canto quando o item está escolhido (até 90).
+
+| Código | Item | Explicação |
+|---|---|---|
+| M1 | Voar | No toque: Toque para começar o voo. / No PC: Direita, Enter ou A começa o voo. |
+| M2 | Obstáculos | Em teste: um desfiladeiro sem fim, com paredes, frestas, vento e uma queda. Ainda sem cores. |
+| M3 | Modos de voo | Quem conduz o voo, ajudas, ritmo do jogo e conforto. |
+| M4 | Asas | Pinturas da Harpia-sol, para comparar em voo. A Sol orgânico acende com a carga. O voo é o mesmo. |
+| M5 | Opções | Som, tela, controles, baía e testes. |
+| M6 | Pausa (título) | |
+| M7 | Continuar | No toque: Ou toque fora dos itens. / No PC: Ou P, Esc ou Start. |
+| M8 | Recomeçar | Na baía: Volta à largada, zera os pontos e sorteia outros ventos. / Em Obstáculos: Volta à largada da pista e zera os pontos. |
+| M12 | Obstáculos, na pausa da baía | Deixa a baía e vai para o desfiladeiro sem fim. Os pontos deste voo zeram. |
+| M9 | Voltar ao início | Sai deste voo e zera os pontos. |
+| M10 | Voltar | Volta para a tela inicial. / Volta para a pausa. / Volta para a tela anterior. |
+| M11 | Qualquer seção que abre | Direita ou toque abre as opções. / Esquerda fecha. |
+
+Nomes das pinturas das asas: Atual, Sol orgânico, Sol guardado, Falésia viva, Vento antigo.
+
+## J. Modos de voo
+| Código | Item | Texto ou explicação |
+|---|---|---|
+| J1 | Quem conduz / Ajustes | Títulos dos dois grupos |
+| J2 | Eu conduzo | Você cuida das asas, do freio, do giro e da câmera. |
+| J3 | A fera me ajuda | Só um direcional. A fera cuida do resto. |
+| J4 | Os dois, no canto | O modo liga ou desliga as ajudas automáticas e escolhe os perdões e o tamanho dos círculos. Abaixo, dá para mudar cada um. |
+| J5 | Os dois, com ajudas misturadas (o modo se chama "Personalizado") | Suas ajudas estão personalizadas. Escolher um modo refaz as quatro automáticas. |
+| | **Seção: Em Obstáculos** | |
+| J6 | Quanto ela ajuda: Muito | Com “A fera me ajuda”. Um toque escolhe o lado. Sem comando, ela passa sozinha por tudo. |
+| J7 | Quanto ela ajuda: Médio | Com “A fera me ajuda”. Você voa, e um toque já basta para ela completar o movimento. Sem comando, ela só corrige desvios pequenos. |
+| J8 | Quanto ela ajuda: Pouco | Com “A fera me ajuda”. Você conduz tudo. Ela cuida das asas e do freio, segura o rumo quando você solta e não deixa bater na parede do lado. |
+| | **Seção: Ajudas no voo** | |
+| J9 | Asas automáticas | A fera bate as asas quando você sobe ou está lento. |
+| J10 | Freio automático | Freia sozinho em curvas fechadas e rápidas. |
+| J11 | Câmera automática | A câmera acompanha o voo sem precisar de comando. |
+| J12 | Giro automático | Gira sozinho em frestas, no meio dos círculos e, de vez em quando, em uma curva fechada bem longa. Em Obstáculos, só para quebrar. |
+| J13 | Desvio assistido | Ajuda a virar quando há uma pedra à frente. |
+| J14 | Grudar de leve na pedra | A asa encosta e acompanha a parede. Vire para fora para soltar. |
+| J15 | Planar rente à água | O ar segura a fera perto da água. Insista para baixo para tocar. |
+| J16 | Planar na areia | A fera acompanha as dunas e desliza ao encostar. Desligado, a areia é dura como pedra. |
+| J17 | Ritmo do jogo | Deixa tudo mais lento ou mais rápido, com o mesmo voo. Menos ritmo dá mais tempo para reagir. |
+| J18 | Ao bater: Suave | Perde velocidade, altura e os pontos em jogo, e segue. |
+| J19 | Ao bater: Firme | Também volta ao último ponto seguro. |
+| | **Seção: Ajudas nos círculos** | |
+| J20 | Perdões na sequência (1, 3 ou Sem limite) | Quantas vezes dá para errar um círculo numerado e seguir. Ele volta mais perto e mais fácil, valendo o mesmo. |
+| J21 | Círculos maiores | Círculos até uma vez e meia maiores. |
+| J22 | Atração até os círculos | Um empurrão leve para o centro do círculo à frente. |
+| | **Seção: Conforto** | |
+| J23 | Reduzir efeitos | Menos partículas e linhas, sem borda borrada, tremor nem abertura brusca da imagem. O voo e os pontos não mudam. |
+| J24 | Linhas de velocidade (Normais, Reduzidas, Desligadas) | Riscos de vento e borda da imagem borrada no rápido. |
+| J25 | Reflexo do sol na lente | Raios, inclusive entre as pedras, e manchas de luz quando o sol está no quadro. |
+| J26 | Tremor da câmera | A câmera treme ao bater e, de leve, nos mergulhos longos. |
+| J27 | Câmera dinâmica | A câmera abre, recua e inclina com a velocidade. Desligue se causar enjoo. |
+| J28 | Para cima sobe | Desligado: para cima mergulha e para baixo sobe. |
+
+As chaves mostram "Ligado" ou "Desligado".
+
+## O. Opções
+| Código | Item | Explicação |
+|---|---|---|
+| | **Seção: Som e vibração** | |
+| O1 | Som (Normal, Baixo, Desligado) | Ar, água, pedra, batida, pontos e círculos. O que o som avisa também aparece na tela. |
+| O2 | Música | Muda com o voo: calma na calmaria, forte no boost e no túnel de vento. É separada dos outros sons. |
+| O3 | Volume da música (Baixo, Médio, Alto) | Só a música. Ar, água, asas e círculos ficam em Som. |
+| O4 | Vibração (Normal, Leve, Desligada), só no celular | O celular vibra ao raspar na pedra, pegar círculos, girar, bater asas, tocar a água e bater. |
+| O5 | Vibração, no Firefox do Android ("Só no Chrome") | O Firefox do Android não deixa nenhum site vibrar. Abra o jogo no Chrome para sentir. |
+| | **Seção: Tela** | |
+| O6 | Minimapa | Mostra a baía vista de cima. A seta é a fera, e o que está à frente dela fica para cima. |
+| O7 | Velocidade e altura | Mostra os números no alto, durante o voo. |
+| O8 | Qualidade (Automática, Alta, Leve) | Leve: para aparelhos que travam. Imagem um pouco menos nítida e menos enfeites ao longe. Automática: escolhe sozinha. O voo é o mesmo. |
+| O9 | Tela no celular (Deitada, Livre) | Deitada: segure o celular de lado. Livre: o jogo segue a posição do aparelho, inclusive em pé. |
+| | **Seção: Controles** | |
+| O10 | Teclas | Trocar as teclas do teclado. No mouse, o botão esquerdo bate asas, o direito freia e a roda gira. |
+| O11 | Botões do controle | Trocar os botões do controle. |
+| O12 | Direcional (À direita, À esquerda) | De que lado fica o direcional. Os botões vão para o outro lado. Com a câmera automática, dá para dirigir de qualquer parte da tela. |
+| O13 | Tamanho dos comandos (Normal, Grande, Enorme) | Botões e direcional na tela. O direcional nasce onde o dedo encosta. |
+| O14 | Rever dicas ("No próximo voo") | As dicas de comando voltam a aparecer em voo, uma por vez, na hora em que fazem falta. |
+| | **Seção: Baía** | |
+| O15 | Círculos | Os numerados formam uma sequência sorteada, um por vez, até o 10. Cada um vale mais que o anterior. Os de anel em pedaços são livres. Passar girando vale mais. |
+| O16 | Túneis de vento | Entre pelo lado mais aberto, no sentido dos riscos brancos: o vento acelera e guia. Para sair, é só virar. Ligam junto com os círculos. |
+
+### Trocar teclas ou botões
+| Código | Quando | Texto |
+|---|---|---|
+| O20 | Lista das ações | Para cima, Para baixo, Esquerda, Direita, Bater asas, Freio, Giro, Recentrar câmera |
+| O21 | Em cada tecla | Enter ou direita, depois a nova tecla. |
+| O22 | Em cada botão do controle | A ou direita, depois o novo botão. |
+| O23 | Esperando a tecla | Aperte a nova tecla para "{ação}". Esc cancela. |
+| O24 | Esperando o botão | Aperte o novo botão para "{ação}". Start cancela. |
+| O25 | Voltar ao padrão | Todos voltam ao que eram. |
+
+## Não precisa mexer
+A seção "Testes" das Opções (contador de quadros, ajuste fino do voo, trocas e momento da música) e o painel de ajuste fino são ferramentas de teste e saem depois.
+
+## Só para leitor de tela
+Menu, Pausar, Pontos guardados, Batidas que restam: {n}, Minimapa, {km} km.
