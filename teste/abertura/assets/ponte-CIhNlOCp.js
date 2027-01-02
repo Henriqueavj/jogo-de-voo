@@ -1,0 +1,1 @@
+var e={segura:!1,aoMontar:e=>{}};export{e as t};

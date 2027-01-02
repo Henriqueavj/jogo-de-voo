@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#a9c4d8" />
+    <link rel="icon" href="data:," />
+    <title>Jogo de voo</title>
+    <style>#carregando{z-index:9;color:#fff6e3;background:#2a2333;place-content:center;justify-items:center;gap:10px;font:500 17px/1.3 Alegreya Sans,system-ui,sans-serif;transition:opacity .2s;display:grid;position:fixed;inset:0}#carregando div{width:192px;height:40px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,#0000,#000 25% 75%,#0000);mask-image:linear-gradient(90deg,#0000,#000 25% 75%,#0000)}#carregando svg{fill:none;stroke:#ffe7b0;stroke-width:3.6px;stroke-linecap:round;will-change:transform;width:448px;height:40px;animation:.7s linear infinite fio;display:block}#carregando p{text-align:center;margin:0;padding:0 24px}#carregando.parado svg,#carregando.parou svg{animation:none}#carregando.sai{opacity:0;pointer-events:none}@keyframes fio{to{transform:translate(-64px)}}</style>
+    <script type="module" crossorigin src="./assets/index-CJ-YUnQr.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/preload-helper-R788qrqa.js">
+  </head>
+  <body>
+    <div id="carregando" role="status">
+      <div><svg viewBox="0 0 448 40" aria-hidden="true"><path pathLength="504" stroke-dasharray="7 5" d="M0 20q16 -15 32 0t32 0q16 -15 32 0t32 0q16 -15 32 0t32 0q16 -15 32 0t32 0q16 -15 32 0t32 0q16 -15 32 0t32 0q16 -15 32 0t32 0" /></svg></div>
+      <p>Abrindo as asas</p>
+    </div>
+    <script>
+      // "Reduzir efeitos" ligado: o fio fica parado
+      try { if (JSON.parse(localStorage.getItem('jogo-voo:1')).reduzir) document.getElementById('carregando').classList.add('parado'); } catch {}
+    </script>
+    <canvas id="cena"></canvas>
+    <div id="interface"></div>
+  </body>
+</html>
